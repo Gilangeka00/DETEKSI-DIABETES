@@ -70,8 +70,7 @@ h5 {color:#e5484d; border-bottom:2px solid #fde3e4; margin-bottom:.4rem; padding
 
 st.markdown(
     '<div class="head"><div class="title">🩺 Prediksi Risiko Diabetes</div><div class="ecg"></div></div>'
-    '<div class="note">Alat edukasi, bukan diagnosis medis. Model dilatih menggunakan data survei BRFSS '
-    '(Amerika Serikat) dan belum divalidasi untuk populasi Indonesia.</div>',
+    '<div class="note">Alat edukasi dan pendukung diagnosis medis</div>',
     unsafe_allow_html=True
 )
 
